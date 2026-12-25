@@ -1,0 +1,6 @@
+{
+  "name": "Dellivery NDR Rescue",
+  "description": "Multilingual WhatsApp-style AI rescue agent, resilient TMS integration, live ops console, eval harness, and 3D parcel showcase for reducing COD RTO rates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
